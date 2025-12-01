@@ -1,0 +1,2 @@
+C:/flutter/projects/RoyalShop/android/app/.cxx/Debug/2f6y2f58/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/flutter/projects/RoyalShop/android/app/.cxx/Debug/2f6y2f58/armeabi-v7a/CMakeFiles/rebuild_cache.dir
